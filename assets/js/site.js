@@ -143,6 +143,13 @@
     s.async = true;
     s.src = 'https://www.googletagmanager.com/gtag/js?id=' + AW;
     document.head.appendChild(s);
+    // Umami (Reichweitenmessung, cookielos), ebenfalls erst nach Einwilligung
+    var u = document.createElement("script");
+    u.defer = true;
+    u.src = "https://cloud.umami.is/script.js";
+    u.setAttribute("data-website-id", "259a5858-741d-4520-9654-838f23c00180");
+    u.setAttribute("data-domains", "belur-immobilien.de,www.belur-immobilien.de");
+    document.head.appendChild(u);
   }
 
   // Wird von lead.js nach erfolgreichem Absenden und beim Klick auf Telefonnummern aufgerufen.
@@ -167,7 +174,7 @@
     b.className = 'cb';
     b.setAttribute('role', 'dialog');
     b.setAttribute('aria-label', 'Datenschutz-Einstellungen');
-    b.innerHTML = '<p>Wir messen mit Google Ads, ob unsere Anzeigen zu Anfragen führen. Dafür wird ein Google-Tag geladen und Daten werden an Google übermittelt, aber nur mit Ihrer Einwilligung. Details in der <a href="/belur-datenschutz.html#ads">Datenschutzerklärung</a>.</p>' +
+    b.innerHTML = '<p>Wir messen mit Google Ads, ob unsere Anzeigen zu Anfragen führen, und mit Umami, welche Seiten besucht werden. Dafür werden Skripte von Google und Umami geladen und Daten an diese Anbieter übermittelt, aber nur mit Ihrer Einwilligung. Details in der <a href="/belur-datenschutz.html#ads">Datenschutzerklärung</a>.</p>' +
       '<div><button type="button" class="n" data-c="nein">Ablehnen</button><button type="button" data-c="ja">Zustimmen</button></div>';
     b.addEventListener('click', function (e) {
       var c = e.target.getAttribute && e.target.getAttribute('data-c');
