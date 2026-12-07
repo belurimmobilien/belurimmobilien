@@ -22,6 +22,12 @@
   to = "/belur-bewertung.html?utm_source=print&utm_campaign=allgemein"
   status = 302
 
+# Entferntes Objekt: dauerhaft auf die Angebotsseite leiten
+[[redirects]]
+  from = "/objekt-kirchheim.html"
+  to = "/belur-immobilien-angebote.html"
+  status = 301
+
 [[headers]]
   for = "/*"
   [headers.values]
