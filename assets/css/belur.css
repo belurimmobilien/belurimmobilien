@@ -23,7 +23,7 @@
   --err: #A12A2A;
   --err-bg: #FBEFEF;
 
-  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --serif: "Segoe UI Light", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 
   --radius: 10px;
@@ -47,7 +47,7 @@ body {
 img { max-width: 100%; height: auto; display: block; }
 a { color: var(--ink); text-decoration-color: var(--accent-light); text-underline-offset: 3px; }
 a:hover { color: var(--accent); }
-h1, h2, h3, h4 { font-family: var(--serif); color: var(--ink); font-weight: 600; line-height: 1.18; letter-spacing: -.01em; margin: 0 0 .5em; }
+h1, h2, h3, h4 { font-family: var(--serif); color: var(--ink); font-weight: 300; line-height: 1.18; letter-spacing: -.01em; margin: 0 0 .5em; }
 h1 { font-size: clamp(2.1rem, 4.6vw, 3.4rem); }
 h2 { font-size: clamp(1.7rem, 3.2vw, 2.5rem); }
 h3 { font-size: 1.3rem; }
@@ -203,7 +203,7 @@ strong { color: var(--ink); font-weight: 600; }
 .step-card { position: relative; padding-top: 3.4rem; }
 .step-card::before {
   counter-increment: step; content: "0" counter(step); position: absolute; top: 1.4rem; left: clamp(22px, 3vw, 32px);
-  font: 600 1.1rem/1 var(--serif); color: var(--accent); letter-spacing: .06em;
+  font: 300 1.1rem/1 var(--serif); color: var(--accent); letter-spacing: .06em;
 }
 
 /* Objektkarten */
@@ -222,10 +222,10 @@ strong { color: var(--ink); font-weight: 600; }
 .prop-card__img .tag { position: absolute; top: 14px; left: 14px; }
 .prop-card__body { padding: 1.3rem 1.4rem 1.4rem; display: flex; flex-direction: column; gap: .35rem; flex: 1; }
 .prop-card__type { font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
-.prop-card__title { font: 600 1.2rem/1.3 var(--serif); color: var(--ink); margin: 0; }
+.prop-card__title { font: 400 1.2rem/1.3 var(--serif); color: var(--ink); margin: 0; }
 .prop-card__loc { font-size: .92rem; color: var(--muted); }
 .prop-card__facts { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin: .8rem 0 0; padding: .9rem 0 0; border-top: 1px solid var(--line); font-size: .9rem; color: var(--ink-2); }
-.prop-card__price { margin-top: auto; padding-top: .9rem; font: 600 1.3rem/1 var(--serif); color: var(--ink); display: flex; justify-content: space-between; align-items: baseline; }
+.prop-card__price { margin-top: auto; padding-top: .9rem; font: 300 1.3rem/1 var(--serif); color: var(--ink); display: flex; justify-content: space-between; align-items: baseline; }
 .prop-card__price small { font: 500 .85rem/1 var(--sans); color: var(--accent); }
 
 /* Filter-Chips */
@@ -242,7 +242,7 @@ strong { color: var(--ink); font-weight: 600; }
 .split img { border-radius: var(--radius); width: 100%; object-fit: cover; }
 @media (max-width: 860px) { .split, .split--narrow-img { grid-template-columns: 1fr; } }
 .portrait { aspect-ratio: 4 / 5; object-position: top; background: var(--surface-2); }
-.quote { font: italic 400 1.3rem/1.5 var(--serif); color: var(--ink); border-left: 2px solid var(--accent-light); padding-left: 1.2rem; margin: 1.5rem 0; }
+.quote { font: italic 300 1.3rem/1.5 var(--serif); color: var(--ink); border-left: 2px solid var(--accent-light); padding-left: 1.2rem; margin: 1.5rem 0; }
 .checklist { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; gap: .8rem; }
 .checklist li { display: flex; gap: .7rem; align-items: flex-start; }
 .checklist .check { margin-top: .25rem; }
@@ -250,7 +250,7 @@ strong { color: var(--ink); font-weight: 600; }
 /* Kennzahlen */
 .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
 .fact { background: var(--surface); padding: 1.1rem 1.2rem; }
-.fact b { display: block; font: 600 1.35rem/1.1 var(--serif); color: var(--ink); }
+.fact b { display: block; font: 400 1.35rem/1.1 var(--serif); color: var(--ink); }
 .fact span { display: block; margin-top: .3rem; font-size: .82rem; line-height: 1.35; color: var(--muted); }
 
 /* FAQ */
@@ -317,13 +317,13 @@ strong { color: var(--ink); font-weight: 600; }
 .step-nav { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-top: 1.8rem; }
 .btn-back { background: none; border: 0; font: 600 .95rem/1 var(--sans); color: var(--muted); cursor: pointer; padding: .8rem 0; min-height: 44px; }
 .btn-back:hover { color: var(--ink); }
-.range-out { font: 600 2rem/1 var(--serif); color: var(--ink); margin: .3rem 0 .6rem; }
+.range-out { font: 300 2rem/1 var(--serif); color: var(--ink); margin: .3rem 0 .6rem; }
 input[type="range"] { width: 100%; accent-color: var(--brand); height: 28px; }
 @keyframes fadein { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 
 /* Ergebnis Werteinschätzung */
 .result { text-align: center; }
-.result__range { font: 600 clamp(1.8rem, 4vw, 2.4rem)/1.15 var(--serif); color: var(--ink); margin: .2rem 0 1rem; }
+.result__range { font: 300 clamp(1.8rem, 4vw, 2.4rem)/1.15 var(--serif); color: var(--ink); margin: .2rem 0 1rem; }
 .method-table { width: 100%; max-width: 440px; margin: 0 auto 1rem; border-collapse: collapse; font-size: .95rem; text-align: left; }
 .method-table td { padding: .6rem .3rem; border-bottom: 1px solid var(--line); }
 .method-table td:nth-child(2) { text-align: right; font-weight: 600; color: var(--ink); white-space: nowrap; }
@@ -360,7 +360,7 @@ input[type="range"] { width: 100%; accent-color: var(--brand); height: 28px; }
 }
 .object-layout { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: clamp(32px, 5vw, 64px); align-items: start; }
 .object-aside { position: sticky; top: calc(var(--header-h) + 20px); }
-.price-box .price { font: 600 2rem/1.1 var(--serif); color: var(--ink); margin: .2rem 0 .3rem; }
+.price-box .price { font: 300 2rem/1.1 var(--serif); color: var(--ink); margin: .2rem 0 .3rem; }
 .price-box hr { border: 0; border-top: 1px solid var(--line); margin: 1.2rem 0; }
 .agent { display: flex; gap: .9rem; align-items: center; }
 .agent img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; object-position: top; }
