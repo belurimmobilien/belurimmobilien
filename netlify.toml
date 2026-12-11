@@ -27,6 +27,11 @@
   from = "/objekt-kirchheim.html"
   to = "/belur-immobilien-angebote.html"
   status = 301
+# Entferntes Objekt (Esslingen, Hedelfinger Straße): dauerhaft auf die Angebotsseite leiten
+[[redirects]]
+  from = "/objekt-esslingen.html"
+  to = "/belur-immobilien-angebote.html"
+  status = 301
 
 [[headers]]
   for = "/*"
